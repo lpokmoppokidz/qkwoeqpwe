@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greenify - Coffee Store</title>
+    <link rel="stylesheet" href="html1.css" />
+    <script src="html1.js" defer></script>
+  </head>
+  <body class="bg-black text-white">
+    <!-- --- 1. NAVBAR --- -->
+    <!-- HTML đã bỏ class Tailwind, dùng class CSS thuần -->
+    <header class="site-header">
+      <nav class="navbar">
+        <!-- Logo và các link chính -->
+        <div class="navbar-left">
+          <a href="#" class="logo">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M2 22c1.25-.98 2.3-2.34 3-4 1.12 1.12 2.3 2.3 4 3 1.7-1.7 2.88-2.88 3-4 .66.7 1.62 1.7 3 3 1.38-1.3 2.3-2.3 3-4C17.7 21.7 13 22 13 22s-4.3-1.7-9-6c-1.35 1.9-2.3 3.35-3 5z"
+              ></path>
+              <path
+                d="m13 14 3-3c.28-.28.43-.66.43-1.06 0-.8-.64-1.44-1.44-1.44-.4 0-.78.15-1.06.43l-3 3"
+              ></path>
+              <path d="M11.5 15.5c-2 2-4.5 3.5-7 5l-1-1c1.5-2.5 3-5 5-7"></path>
+              <path
+                d="M14 13c.28-.28.43-.66.43-1.06 0-.8-.64-1.44-1.44-1.44-.4 0-.78.15-1.06.43l-3 3"
+              ></path>
+            </svg>
+            GREENIFY
+          </a>
+          <ul class="navbar-links">
+            <li><a href="#">Catalog</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Q&A</a></li>
+            <li><a href="#">Delivery and payment</a></li>
+          </ul>
+        </div>
+
+        <!-- Giỏ hàng -->
+        <a href="#" class="navbar-cart">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path
+              d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+            ></path>
+          </svg>
+          <span class="cart-text">Go to cart</span>
+        </a>
+      </nav>
+    </header>
+    <div class="container">
+      <!-- --- 2. HERO SECTION --- -->
+      <section class="hero-section">
+        <div class="hero-content">
+          <h1>Coffe store</h1>
+          <p>
+            Order a plant and get a checklist with a detailed description of the
+            ideal plant care.
+          </p>
+          <a href="#catalog" class="cta-button"> Go to the catalog </a>
+        </div>
+      </section>
+
+      <!-- --- 3. CATALOG SECTION --- -->
+      <section id="catalog" class="catalog-section">
+        <h2 class="catalog-title">Catalog</h2>
+
+        <div class="catalog-tabs">
+          <button class="tab-btn tab-active" data-tab="plants">Plants</button>
+          <button class="tab-btn" data-tab="care">Care</button>
+          <button class="tab-btn" data-tab="pots">Pots and planters</button>
+        </div>
+
+        <!-- Tab Plants -->
+        <div id="plants" class="tab-content product-grid">
+          <!-- Product Card 1 -->
+          <div class="product-card">
+            <img
+              src="https://placehold.co/400x400/1a1a1a/555555?text=Aucuba"
+              alt="Aucuba"
+            />
+            <div class="product-card-content">
+              <h3>AUCUBA</h3>
+              <p class="description">A brief description of this plant, etc.</p>
+              <p class="price">15.99 $</p>
+              <a href="html2.html" class="buy-btn">Buy it now</a>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="product-card">
+            <img
+              src="https://placehold.co/400x400/1a1a1a/555555?text=Dracaena"
+              alt="Dracaena"
+            />
+            <div class="product-card-content">
+              <h3>DRACAENA</h3>
+              <p class="description">A brief description of this plant, etc.</p>
+              <p class="price">19.99 $</p>
+              <a href="html2.html" class="buy-btn">Buy it now</a>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="product-card">
+            <img
+              src="https://placehold.co/400x400/1a1a1a/555555?text=Aglaonema"
+              alt="Aglaonema Silver"
+            />
+            <div class="product-card-content">
+              <h3>AGLAONEMA SILVER</h3>
+              <p class="description">A brief description of this plant, etc.</p>
+              <p class="price">22.99 $</p>
+              <a href="html2.html" class="buy-btn">Buy it now</a>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="product-card">
+            <img
+              src="https://placehold.co/400x400/1a1a1a/555555?text=Calla"
+              alt="Calla"
+            />
+            <div class="product-card-content">
+              <h3>CALLA</h3>
+              <p class="description">A brief description of this plant, etc.</p>
+              <p class="price">13.99 $</p>
+              <a href="html2.html" class="buy-btn">Buy it now</a>
+            </div>
+          </div>
+
+          <!-- Product Card 5 -->
+          <div class="product-card">
+            <img
+              src="https://placehold.co/400x400/1a1a1a/555555?text=Asplenium"
+              alt="Asplenium"
+            />
+            <div class="product-card-content">
+              <h3>ASPLENIUM</h3>
+              <p class="description">A brief description of this plant, etc.</p>
+              <p class="price">13.99 $</p>
+              <a href="html2.html" class="buy-btn">Buy it now</a>
+            </div>
+          </div>
+
+          <!-- Product Card 6 -->
+          <div class="product-card">
+            <img
+              src="https://placehold.co/400x400/1a1a1a/555555?text=Cordilina"
+              alt="Cordilina Kiwi"
+            />
+            <div class="product-card-content">
+              <h3>CORDILINA KIWI</h3>
+              <p class="description">A brief description of this plant, etc.</p>
+              <p class="price">13.99 $</p>
+              <a href="html2.html" class="buy-btn">Buy it now</a>
+            </div>
+          </div>
+
+          <!-- Product Card 7 -->
+          <div class="product-card">
+            <img
+              src="https://placehold.co/400x400/1a1a1a/555555?text=Kalatea"
+              alt="Kalatea Zebrina"
+            />
+            <div class="product-card-content">
+              <h3>KALATEA ZEBRINA</h3>
+              <p class="description">A brief description of this plant, etc.</p>
+              <p class="price">15.99 $</p>
+              <a href="html2.html" class="buy-btn">Buy it now</a>
+            </div>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="product-card">
+            <img
+              src="https://placehold.co/400x400/1a1a1a/555555?text=Fatsia"
+              alt="Fatsia Japonica"
+            />
+            <div class="product-card-content">
+              <h3>FATSIA JAPONICA</h3>
+              <p class="description">A brief description of this plant, etc.</p>
+              <p class="price">15.99 $</p>
+              <a href="html2.html" class="buy-btn">Buy it now</a>
+            </div>
+          </div>
+
+          <!-- Product Card 9 -->
+          <div class="product-card">
+            <img
+              src="https://placehold.co/400x400/1a1a1a/555555?text=Calathea"
+              alt="Calathea"
+            />
+            <div class="product-card-content">
+              <h3>CALATHEA</h3>
+              <p class="description">A brief description of this plant, etc.</p>
+              <p class="price">15.99 $</p>
+              <a href="html2.html" class="buy-btn">Buy it now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Care (Bị ẩn) -->
+        <div id="care" class="tab-content hidden">
+          <p style="text-align: center; color: #9ca3af; margin-top: 3rem">
+            Nội dung cho "Care" sẽ xuất hiện ở đây.
+          </p>
+        </div>
+
+        <!-- Tab Pots (Bị ẩn) -->
+        <div id="pots" class="tab-content hidden">
+          <p style="text-align: center; color: #9ca3af; margin-top: 3rem">
+            Nội dung cho "Pots and planters" sẽ xuất hiện ở đây.
+          </p>
+        </div>
+      </section>
+
+      <!-- --- 4. FOOTER --- -->
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <!-- Contacts -->
+          <div class="footer-column">
+            <h4>Contacts</h4>
+            <ul>
+              <li><a href="tel:+442071234567">+44 20 7123 4567</a></li>
+              <li>
+                <a href="mailto:plantstore@mail.com">plantstore@mail.com</a>
+              </li>
+              <li class="footer-socials">
+                <a href="#">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                    ></path>
+                  </svg>
+                </a>
+                <a href="#">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </a>
+                <a href="#">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M22.54 6.42a1.6 1.6 0 0 0-1.18-1.18C19.97 4.5 12 4.5 12 4.5s-7.97 0-9.36.74A1.6 1.6 0 0 0 1.46 6.42 16.3 16.3 0 0 0 .5 12a16.3 16.3 0 0 0 .96 5.58A1.6 1.6 0 0 0 2.64 18.76c1.39.74 9.36.74 9.36.74s7.97 0 9.36-.74a1.6 1.6 0 0 0 1.18-1.18A16.3 16.3 0 0 0 23.5 12a16.3 16.3 0 0 0-.96-5.58z"
+                    ></path>
+                    <polygon
+                      points="9.5 15.5 15.5 12 9.5 8.5 9.5 15.5"
+                    ></polygon>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Catalog Links -->
+          <div class="footer-column">
+            <h4>Catalog</h4>
+            <ul>
+              <li><a href="#">Plants</a></li>
+              <li><a href="#">Plant Care Products</a></li>
+              <li><a href="#">Pots and Planters</a></li>
+            </ul>
+          </div>
+
+          <!-- About Store -->
+          <div class="footer-column">
+            <h4>About store</h4>
+            <ul>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Q&A</a></li>
+              <li><a href="#">Delivery and payment</a></li>
+            </ul>
+          </div>
+
+          <!-- Empty Column (for spacing) -->
+          <div></div>
+        </div>
+
+        <!-- Bottom Footer -->
+        <div class="footer-bottom">
+          <p>Privacy policy</p>
+          <p>Users agreement</p>
+          <p>Terms of exchange and refund</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
